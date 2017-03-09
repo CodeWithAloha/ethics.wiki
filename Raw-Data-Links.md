@@ -1,5 +1,3 @@
-# Raw Data Links
-
    * [Hawaii Ethics Commission](http://ethics.hawaii.gov/) 
       * Gift Disclosure
          * [2016](http://ethics.hawaii.gov/2016-gift/)
